@@ -1077,6 +1077,7 @@ puts white{ bold{ "Prisoners were set free in Paris in September, 1719, and late
 puts white{ "The 'Mythical Man-Month' is now the 'Mythical Token-Minute'." } + black{ bold{ " - @chuckhoupt (2026)" } }
 puts white{ "Normally I'd say \"assume ignorance before incompetence before malice\" but with the current US political climate it's usually all 3 at the same time." } + black{ bold{ " - @eqvinox (2026)" } }
 puts white{ "All men should strive to learn before they die what they're running from, and to, and why." } + black{ bold{ " - James Thurber" } }
+puts white{ bold{ "slopmancier" } } + white{ ", n. sémillant suppôt du software, singe savamment sans savoir, sifflant ses solutions sans substance." } + black { bold{ " - ChatGPT on AI programmers (2026)" } }
 
 # Machining themed
 puts "----- machining -----"
