@@ -2267,6 +2267,7 @@ puts white{ "Generally " } + white{ bold{ "manufacturing is underrated and desig
 puts white{ "Believe the conversation, not the paper." } + black{ bold{ " - Elon Musk (on hiring)" } }
 puts white{ "Physics is law, everything else is a recommendation." } + black{ bold{ " - Elon Musk" } }
 puts white{ "Once you understand the fundamental laws of physics - and there are not that many of them - then everything else is engineering." } + black{ bold{ " - Elon Musk" } }
+puts white{ "If simulation theory is correct, then simulations with the most interesting outcomes are the most likely, because simulations that are not interesting will be terminated." } + black{ bold{ " - Elon Musk" } }
 
 # Michael Moritz
 puts "---- Michael Moritz ----"
