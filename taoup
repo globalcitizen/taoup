@@ -2270,6 +2270,7 @@ puts white{ "Once you understand the fundamental laws of physics - and there are
 puts white{ "If simulation theory is correct, then simulations with the most interesting outcomes are the most likely, because simulations that are not interesting will be terminated." } + black{ bold{ " - Elon Musk" } }
 puts white{ "Really what will happen is that the pure AI, pure robotics corporations or collectives will far outperform any corporations that have humans in the loop, and this will happen very quickly." } + black{ bold{ " - Elon Musk" } }
 puts white{ "Sometimes the tiny things are decisive in victory." } + black{ bold{ " - Elon Musk" } }
+puts white{ "If civilization progresses, AI will vastly exceed the sum of all human intelligence. There will be far more robots than humans." } + black{ bold{ " - Elon Musk" } }
 
 # Michael Moritz
 puts "---- Michael Moritz ----"
