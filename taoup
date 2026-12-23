@@ -1080,6 +1080,7 @@ puts white{ "All men should strive to learn before they die what they're running
 puts white{ bold{ "slopmancier" } } + white{ ", n. sémillant suppôt du software, singe savamment sans savoir, sifflant ses solutions sans substance." } + black { bold{ " - ChatGPT on AI programmers (2026)" } }
 puts white{ "If you direct it in the right way, it essentially solves all the problems we have today, which are problems of shortage." } + black{ bold{ " - Bill Gates, on AI (2026)" } }
 puts white{ "Humongous fungus." } + black{ bold{ " - Jonathan Silvertown, 'Trees Before Trees: A Natural History of Billions of Years of Plant Evolution' (2026)" } }
+puts white{ "Innovation and competitiveness are closely linked. But [...] Bell Labs' history demonstrates that the truth is actually far more complicated... " } + white{ bold{ "creative environments that foster a rich exchange of ideas are far more important in eliciting new insights than are the forces of competition" } } + white{ "." } + black{ bold{ " - Jon Gertner (2012)" } }
 
 # Machining themed
 puts "----- machining -----"
