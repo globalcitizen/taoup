@@ -1081,6 +1081,7 @@ puts white{ bold{ "slopmancier" } } + white{ ", n. sémillant suppôt du softwar
 puts white{ "If you direct it in the right way, it essentially solves all the problems we have today, which are problems of shortage." } + black{ bold{ " - Bill Gates, on AI (2026)" } }
 puts white{ "Humongous fungus." } + black{ bold{ " - Jonathan Silvertown, 'Trees Before Trees: A Natural History of Billions of Years of Plant Evolution' (2026)" } }
 puts white{ "Innovation and competitiveness are closely linked. But [...] Bell Labs' history demonstrates that the truth is actually far more complicated... " } + white{ bold{ "creative environments that foster a rich exchange of ideas are far more important in eliciting new insights than are the forces of competition" } } + white{ "." } + black{ bold{ " - Jon Gertner (2012)" } }
+puts white{ bold{ "Don't trust code, period." } } + white{ " Vibe-coded or not, all code dependencies are massive liabilities." } + black{ bold{ " - @struant (2026)" } }
 
 # Machining themed
 puts "----- machining -----"
